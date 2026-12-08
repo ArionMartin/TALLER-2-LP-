@@ -1,0 +1,10 @@
+target/
+project/target/
+project/project/
+.metals/
+.bloop/
+.bsp/
+.tools/
+cs.exe
+*.class
+*.log
