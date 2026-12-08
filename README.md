@@ -1,6 +1,6 @@
 # Prototipo DSL de Reglas y Validacion en Scala 3
 
-Prototipo practico para el Trabajo de Investigacion y Taller Practico Evaluado de Lenguajes de Programacion.
+Prototipo practico Laboratorio 2 lp 
 
 ## Caracteristicas implementadas
 - **Type Class (Evaluador[-R])** con instancias given y resolucion mediante summon.
